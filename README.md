@@ -123,4 +123,4 @@ Mid-Senior and Entry level are the most frequently advertised experience levels.
 ## 🔗 Sources
 
 - Kaggle — LinkedIn Job Postings (2023–2024).
-- Geographical reference datasets used for location classification.
+- USPS — State Names and Abbreviations.
