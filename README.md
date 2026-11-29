@@ -115,7 +115,6 @@ Mid-Senior and Entry level are the most frequently advertised experience levels.
 - Python
 - Pandas
 - Matplotlib
-- Seaborn
 - Plotly
 - Jupyter Notebook
 
